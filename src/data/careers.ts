@@ -1,0 +1,63 @@
+export const careers = [
+  {
+    slug: 'senior-full-stack-developer',
+    title: 'Senior Full Stack Developer',
+    department: 'Engineering',
+    location: 'Remote / Hybrid',
+    type: 'Full-time',
+    experience: '5+ years',
+    description: 'We are looking for an experienced Full Stack Developer to lead our core product team. You will drive architectural decisions and mentor junior developers.',
+    responsibilities: [
+      'Architect and build scalable solutions using Next.js and Node.js.',
+      'Collaborate with design and product teams to define feature specifications.',
+      'Mentor junior engineers and conduct code reviews.',
+      'Optimize applications for maximum speed and scalability.',
+    ],
+    requirements: [
+      '5+ years of experience with React, Node.js, and TypeScript.',
+      'Deep understanding of server-side rendering and static site generation.',
+      'Experience with AWS or similar cloud platforms.',
+      'Strong problem-solving skills and attention to detail.',
+    ],
+  },
+  {
+    slug: 'senior-ui-ux-designer',
+    title: 'Senior UI/UX Designer',
+    department: 'Design',
+    location: 'New York, USA',
+    type: 'Full-time',
+    experience: '5+ years',
+    description: 'Join our award-winning design team to craft user-centric digital experiences.',
+    responsibilities: [
+      'Lead design projects from concept to delivery.',
+      'Create wireframes, prototypes, and high-fidelity mockups.',
+      'Conduct user research and usability testing.',
+      'Contribute to our internal design system.',
+    ],
+    requirements: [
+      'Portfolio demonstrating strong visual design and UX skills.',
+      'Proficiency in Figma and Adobe Creative Suite.',
+      'Experience working in an agile environment.',
+      'Excellent communication and storytelling skills.',
+    ],
+  },
+    {
+    slug: 'ai-ml-engineer',
+    title: 'AI/ML Engineer',
+    department: 'Data Science',
+    location: 'Bangalore, India',
+    type: 'Full-time',
+    experience: '3+ years',
+    description: 'Build the next generation of intelligent applications using state-of-the-art ML models.',
+    responsibilities: [
+      'Develop and deploy machine learning models.',
+      'Work with large datasets to extract actionable insights.',
+      'Collaborate with engineering teams to integrate AI features.',
+    ],
+    requirements: [
+      'Strong background in Python, TensorFlow, or PyTorch.',
+      'Experience with NLP or Computer Vision.',
+      'Knowledge of cloud-based ML services (AWS SageMaker, Google Vertex AI).',
+    ],
+  },
+];
