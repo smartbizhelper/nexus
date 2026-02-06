@@ -19,6 +19,7 @@ export function useGlobalSearch() {
       }
       if (e.key === 'Escape') {
         setIsOpen(false);
+        
       }
     };
     window.addEventListener('keydown', handleKeyDown);
