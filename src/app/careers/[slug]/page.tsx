@@ -1,6 +1,8 @@
 import { notFound } from 'next/navigation';
 import { careers } from '@/data/careers';
 import { CareerForm } from '@/components/forms/CareerForm';
+import { StructuredData } from '@/components/seo/StructuredData';
+import { generateJobPostingSchema } from '@/lib/structuredData';
 
 export async function generateStaticParams() {
   return careers.map((job) => ({
@@ -14,8 +16,11 @@ export default async function JobDetailPage({ params }: { params: Promise<{ slug
 
   if (!job) return notFound();
 
+  const jobSchema = generateJobPostingSchema(slug);
+
   return (
     <>
+      {jobSchema && <StructuredData data={jobSchema} />}
       <section className="pt-32 pb-20 bg-primary-dark text-white">
         <div className="container mx-auto px-4 max-w-4xl text-center">
            <span className="inline-block bg-accent-primary text-primary-dark font-bold px-3 py-1 rounded-full text-sm mb-6">

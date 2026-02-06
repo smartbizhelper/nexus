@@ -1,6 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
+  darkMode: "class",
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -59,6 +60,17 @@ const config: Config = {
         "5xl": "var(--text-5xl)",
         "6xl": "var(--text-6xl)",
         "7xl": "var(--text-7xl)",
+        "fluid-xs": "var(--text-fluid-xs)",
+        "fluid-sm": "var(--text-fluid-sm)",
+        "fluid-base": "var(--text-fluid-base)",
+        "fluid-lg": "var(--text-fluid-lg)",
+        "fluid-xl": "var(--text-fluid-xl)",
+        "fluid-2xl": "var(--text-fluid-2xl)",
+        "fluid-3xl": "var(--text-fluid-3xl)",
+        "fluid-4xl": "var(--text-fluid-4xl)",
+        "fluid-5xl": "var(--text-fluid-5xl)",
+        "fluid-6xl": "var(--text-fluid-6xl)",
+        "fluid-7xl": "var(--text-fluid-7xl)",
       },
     },
   },
