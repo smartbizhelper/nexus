@@ -8,6 +8,7 @@ import { MobileNav } from './MobileNav';
 import { Button } from '../ui/Button';
 import { cn } from '@/components/ui/Button';
 import { SearchTrigger } from '@/components/search/SearchTrigger';
+import { ThemeToggle } from '@/components/theme/ThemeToggle';
 
 export function Navbar() {
   const { isScrolled } = useStickyNav();
@@ -88,6 +89,8 @@ export function Navbar() {
           })}
           
           <SearchTrigger />
+
+          <ThemeToggle />
 
           <Link href="/contact">
             <Button variant="primary" size="sm" className="hover:shadow-lg hover:shadow-accent-primary/20">

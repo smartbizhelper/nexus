@@ -2,6 +2,8 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { blogPosts } from '@/data/blogPosts';
 import { CTABanner } from '@/components/sections/CTABanner';
+import { StructuredData } from '@/components/seo/StructuredData';
+import { generateBlogPostSchema } from '@/lib/structuredData';
 
 export async function generateStaticParams() {
   return blogPosts.map((post) => ({
@@ -15,8 +17,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   if (!post) return notFound();
 
+  const blogSchema = generateBlogPostSchema(slug);
+
   return (
     <>
+      {blogSchema && <StructuredData data={blogSchema} />}
       <section className="pt-32 pb-20 bg-primary-dark text-white">
         <div className="container mx-auto px-4 max-w-4xl text-center">
            <div className="flex items-center justify-center gap-4 text-sm font-bold tracking-wider text-accent-primary mb-6">

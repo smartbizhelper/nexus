@@ -3,6 +3,8 @@ import { services } from '@/data/services';
 import { CTABanner } from '@/components/sections/CTABanner';
 import { Button } from '@/components/ui/Button';
 import { CheckCircle2 } from 'lucide-react';
+import { StructuredData } from '@/components/seo/StructuredData';
+import { generateServiceSchema } from '@/lib/structuredData';
 
 export async function generateStaticParams() {
   const params: { slug: string }[] = [];
@@ -33,6 +35,7 @@ export default async function ServiceDetail({ params }: { params: Promise<{ slug
 
   return (
     <>
+      <StructuredData data={generateServiceSchema(serviceItem.title, serviceItem.description)} />
       <section className="pt-40 pb-20 bg-primary-dark text-white">
         <div className="container mx-auto px-4 max-w-7xl">
            <span className="text-accent-primary uppercase tracking-widest font-bold text-sm mb-4 block">
