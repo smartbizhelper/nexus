@@ -21,10 +21,10 @@ function StatItem({ value, label }: { value: number; label: string }) {
 
 export function StatsCounter() {
   const stats = [
-    { value: 3000, label: 'Projects' },
-    { value: 150, label: 'Clients' },
-    { value: 50, label: 'Domains' },
-    { value: 600, label: 'Products Designed' },
+    { value: 50, label: 'Clients Advised' },
+    { value: 120, label: 'Strategy Projects' },
+    { value: 15, label: 'Industries' },
+    { value: 35, label: 'Tech Solutions Delivered' },
   ];
 
   return (

@@ -12,13 +12,13 @@ export interface SearchResult {
 }
 
 const staticPages: SearchResult[] = [
-  { id: 'page-home', title: 'Home', description: 'Nexus Tech — Software Services & Digital Solutions', url: '/', category: 'Page' },
+  { id: 'page-home', title: 'Home', description: 'SCLADE — Business & Technology Advisory', url: '/', category: 'Page' },
   { id: 'page-about', title: 'About Us', description: 'Our story, culture, leadership, and mission', url: '/about', category: 'Page' },
   { id: 'page-services', title: 'Services', description: 'All services we offer', url: '/services', category: 'Page' },
   { id: 'page-work', title: 'Our Work', description: 'Case studies and portfolio', url: '/work', category: 'Page' },
   { id: 'page-clients', title: 'Clients', description: 'Trusted by industry leaders', url: '/clients', category: 'Page' },
   { id: 'page-blog', title: 'Blog', description: 'Insights, tutorials, and articles', url: '/blog', category: 'Page' },
-  { id: 'page-careers', title: 'Careers', description: 'Open positions at Nexus Tech', url: '/careers', category: 'Page' },
+  { id: 'page-careers', title: 'Careers', description: 'Open positions at SCLADE', url: '/careers', category: 'Page' },
   { id: 'page-contact', title: 'Contact', description: 'Get in touch with our team', url: '/contact', category: 'Page' },
 ];
 

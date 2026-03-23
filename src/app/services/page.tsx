@@ -16,7 +16,7 @@ export default function ServicesPage() {
         <div className="container mx-auto px-4 max-w-7xl text-center">
            <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6">What We Do</h1>
            <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-             Comprehensive digital solutions tailored for the modern enterprise.
+             We help businesses design strategy, build technology, and execute growth through structured advisory and delivery support.
            </p>
         </div>
       </section>

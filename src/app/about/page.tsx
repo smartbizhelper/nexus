@@ -6,18 +6,18 @@ import { Card } from '@/components/ui/Card';
 import { Target, Zap, Users, Shield, Globe, Award } from 'lucide-react';
 
 export const metadata = {
-  title: 'About Us',
-  description: 'We are Nexus Tech, a global software services company.',
+  title: 'About SCLADE',
+  description: 'SCLADE is a business and technology advisory firm working with startups and growth-stage companies to help them build strong foundations and scale sustainably.',
 };
 
 export default function AboutPage() {
   const values = [
-    { icon: Target, title: 'Precision', desc: 'We value accuracy in every line of code.' },
-    { icon: Zap, title: 'Speed', desc: 'Rapid delivery without compromising quality.' },
-    { icon: Users, title: 'Collaboration', desc: 'We work with you, not just for you.' },
-    { icon: Shield, title: 'Integrity', desc: 'Transparency is at the core of our business.' },
-    { icon: Globe, title: 'Global View', desc: 'Solutions designed for a connected world.' },
-    { icon: Award, title: 'Excellence', desc: 'We strive for perfection in every project.' },
+    { icon: Target, title: 'Practical Advisory', desc: 'Hands-on, outcome-driven guidance — not generic consulting.' },
+    { icon: Zap, title: 'Execution Focus', desc: 'We don\'t just plan — we help you execute and scale.' },
+    { icon: Users, title: 'Founder-Centric', desc: 'We work closely with founders and leadership teams.' },
+    { icon: Shield, title: 'Tech + Business', desc: 'Business and technology expertise under one roof.' },
+    { icon: Globe, title: 'Long-term Partners', desc: 'We build lasting partnerships, not one-off engagements.' },
+    { icon: Award, title: 'Structured Clarity', desc: 'Clear, structured advisory rather than generic consulting.' },
   ];
 
   return (
@@ -26,10 +26,10 @@ export default function AboutPage() {
       <section className="pt-32 pb-20 bg-primary-dark text-white">
         <div className="container mx-auto px-4 max-w-7xl">
           <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6 text-center">
-            Innovative Solutions,<br/> Unmatched Excellence
+            About SCLADE
           </h1>
           <p className="text-xl text-center text-gray-400 max-w-3xl mx-auto">
-            We are a team of creative thinkers and builders, pushing through complexity to solve problems worth solving.
+            Business and technology advisory for startups and growth-stage companies.
           </p>
         </div>
       </section>
@@ -39,19 +39,22 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 max-w-7xl flex flex-col md:flex-row items-center gap-16">
           <div className="w-full md:w-1/2">
              <h2 className="text-4xl font-serif font-bold text-primary-dark mb-6">
-               Pushing through complexity
+               Building strong foundations for scale
              </h2>
              <p className="text-text-secondary text-lg leading-relaxed mb-6">
-               At Nexus Tech, we believe technology should be an enabler, not a bottleneck. Our mission is to simplify the complex digital landscape for enterprises, enabling them to focus on what they do best.
+               SCLADE is a business and technology advisory firm working with startups and growth-stage companies to help them build strong foundations and scale sustainably.
+             </p>
+             <p className="text-text-secondary text-lg leading-relaxed mb-6">
+               We work closely with founders and leadership teams to bring clarity across business strategy, technology decisions, and execution.
              </p>
              <p className="text-text-secondary text-lg leading-relaxed">
-               Founded in 2010, we have grown from a small garage team to a global consultancy with over 500 experts across 4 continents.
+               Our approach is practical, hands-on, and outcome-driven. We partner with businesses through strategy, build, and scale phases.
              </p>
           </div>
           <div className="w-full md:w-1/2 relative h-[400px] rounded-lg overflow-hidden shadow-2xl">
              <Image 
-               src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?w=800&q=80" 
-               alt="Our Mission" 
+               src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?w=800&q=80" 
+               alt="SCLADE Advisory" 
                fill 
                className="object-cover"
              />
@@ -59,10 +62,10 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Values */}
+      {/* Values / Why SCLADE */}
       <section className="py-20 bg-bg-light">
         <div className="container mx-auto px-4 max-w-7xl">
-           <h2 className="text-4xl font-serif font-bold text-center mb-16">What makes us Unique?</h2>
+           <h2 className="text-4xl font-serif font-bold text-center mb-16">Why SCLADE</h2>
            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
              {values.map((val) => (
                <Card key={val.title} className="p-8 group hover:border-t-4 hover:border-t-accent-primary transition-all">
@@ -75,8 +78,18 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Team/Founders */}
+      {/* Who We Work With */}
       <section className="py-20 bg-white">
+        <div className="container mx-auto px-4 max-w-7xl text-center">
+           <h2 className="text-4xl font-serif font-bold mb-6">Who We Work With</h2>
+           <p className="text-text-secondary text-lg max-w-3xl mx-auto leading-relaxed">
+             Startups, digital-first businesses, and growth-stage companies looking to strengthen strategy, technology, and execution. We work with founders and leadership teams who value clarity, structure, and outcome-driven partnerships.
+           </p>
+        </div>
+      </section>
+
+      {/* Team/Leadership */}
+      <section className="py-20 bg-bg-light">
         <div className="container mx-auto px-4 max-w-7xl">
            <h2 className="text-4xl font-serif font-bold text-center mb-16">Our Leadership</h2>
            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -85,7 +98,7 @@ export default function AboutPage() {
                  <div className="relative w-full aspect-[3/4] mb-6 overflow-hidden rounded-lg grayscale group-hover:grayscale-0 transition-all duration-500">
                     <Image src={member.image} alt={member.name} fill className="object-cover" />
                  </div>
-                 <h3 className="text-xl font-bold bg-white inline-block relative z-10 px-2">{member.name}</h3>
+                 <h3 className="text-xl font-bold bg-bg-light inline-block relative z-10 px-2">{member.name}</h3>
                  <p className="text-accent-primary font-medium text-sm mb-2">{member.role}</p>
                  <p className="text-text-muted text-sm px-4">{member.bio}</p>
                </div>

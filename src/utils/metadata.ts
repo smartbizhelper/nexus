@@ -1,31 +1,31 @@
 import { Metadata } from 'next';
 
-const TITLE = 'Nexus Tech | Software Services & Digital Solutions';
-const DESCRIPTION = 'Nexus Tech delivers custom software, AI/ML, cloud solutions, and UX design for enterprises. 150+ clients, 3000+ projects.';
+const TITLE = 'SCLADE | Business & Technology Advisory';
+const DESCRIPTION = 'SCLADE helps startups and growing businesses design strategy, build technology, and scale with clarity. Business strategy, technology solutions, and growth advisory.';
 
 const defaultMetadata: Metadata = {
-  metadataBase: new URL('https://nexustech.com'),
+  metadataBase: new URL('https://sclade.com'),
   title: TITLE,
   description: DESCRIPTION,
-  keywords: ['software development', 'custom software', 'AI solutions', 'digital transformation', 'cloud services'],
+  keywords: ['business advisory', 'technology consulting', 'startup advisory', 'business strategy', 'technology architecture', 'growth consulting', 'digital solutions', 'fundraising advisory', 'business operations', 'financial planning'],
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://nexustech.com',
-    siteName: 'Nexus Tech',
+    url: 'https://sclade.com',
+    siteName: 'SCLADE',
     images: [
       {
         url: '/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Nexus Tech - Software Services',
+        alt: 'SCLADE - Business & Technology Advisory',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Nexus Tech | Software Services & Digital Solutions',
-    description: 'Nexus Tech delivers custom software, AI/ML, cloud solutions, and UX design for enterprises.',
+    title: 'SCLADE | Business & Technology Advisory',
+    description: 'SCLADE helps startups and growing businesses design strategy, build technology, and scale with clarity.',
     images: ['/images/og-image.png'],
   },
   icons: {
@@ -50,24 +50,24 @@ export function constructMetadata({
 } = {}): Metadata {
   return {
     ...defaultMetadata,
-    title: title ? `${title} | Nexus Tech` : TITLE,
+    title: title ? `${title} | SCLADE` : TITLE,
     description: description || DESCRIPTION,
     openGraph: {
       ...defaultMetadata.openGraph,
-      title: title ? `${title} | Nexus Tech` : TITLE,
+      title: title ? `${title} | SCLADE` : TITLE,
       description: description || DESCRIPTION,
       images: [
         {
           url: image,
           width: 1200,
           height: 630,
-          alt: title || 'Nexus Tech',
+          alt: title || 'SCLADE',
         },
       ],
     },
     twitter: {
       ...defaultMetadata.twitter,
-      title: title ? `${title} | Nexus Tech` : TITLE,
+      title: title ? `${title} | SCLADE` : TITLE,
       description: description || DESCRIPTION,
       images: [image],
     },

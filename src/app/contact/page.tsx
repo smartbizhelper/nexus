@@ -2,8 +2,8 @@ import { ContactForm } from '@/components/forms/ContactForm';
 import { Mail, Phone, MapPin, Clock } from 'lucide-react';
 
 export const metadata = {
-  title: 'Contact Us | Nexus Tech',
-  description: 'Get in touch with our team of experts.',
+  title: 'Contact | SCLADE',
+  description: 'Connect with SCLADE for business strategy, technology advisory, and growth support. Schedule a consultation today.',
 };
 
 export default function ContactPage() {
@@ -11,8 +11,8 @@ export default function ContactPage() {
     <>
       <section className="bg-primary-dark text-white pt-32 pb-20">
         <div className="container mx-auto px-6">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold mb-6">Let's build something <span className="text-accent-primary">extraordinary</span>.</h1>
-          <p className="text-xl text-gray-300 max-w-2xl">Ready to transform your digital presence? Our team is standing by to help you achieve your goals through innovative technology solutions.</p>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold mb-6">Connect with <span className="text-accent-primary">SCLADE</span></h1>
+          <p className="text-xl text-gray-300 max-w-2xl">Ready to bring clarity to your strategy, technology, and growth? Our team is here to help you design, build, and scale with confidence.</p>
         </div>
       </section>
 
@@ -30,8 +30,8 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-bold text-lg text-primary-dark mb-1">Email Us</h3>
-                      <a href="mailto:hello@nexustech.com" className="text-text-secondary hover:text-accent-primary transition-colors">hello@nexustech.com</a>
-                      <p className="text-sm text-text-muted mt-1">We'll respond within 24 hours.</p>
+                      <a href="mailto:hello@sclade.com" className="text-text-secondary hover:text-accent-primary transition-colors">hello@sclade.com</a>
+                      <p className="text-sm text-text-muted mt-1">We&apos;ll respond within 24 hours.</p>
                     </div>
                  </div>
 
@@ -41,8 +41,8 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-bold text-lg text-primary-dark mb-1">Call Us</h3>
-                      <a href="tel:+15551234567" className="text-text-secondary hover:text-accent-primary transition-colors">+1 (555) 123-4567</a>
-                      <p className="text-sm text-text-muted mt-1">Mon-Fri from 9am to 6pm EST.</p>
+                      <a href="tel:+1xxxxxxxxxx" className="text-text-secondary hover:text-accent-primary transition-colors">+1 (xxx) xxx-xxxx</a>
+                      <p className="text-sm text-text-muted mt-1">Mon-Fri from 9am to 6pm.</p>
                     </div>
                  </div>
 
@@ -51,8 +51,8 @@ export default function ContactPage() {
                       <MapPin className="w-5 h-5 text-accent-primary" />
                     </div>
                     <div>
-                      <h3 className="font-bold text-lg text-primary-dark mb-1">Visit Us</h3>
-                      <p className="text-text-secondary">101 Tech Avenue, Suite 500<br/>San Francisco, CA 94105</p>
+                      <h3 className="font-bold text-lg text-primary-dark mb-1">Location</h3>
+                      <p className="text-text-secondary">Remote-first advisory firm<br/>Global reach</p>
                     </div>
                  </div>
 
@@ -69,9 +69,9 @@ export default function ContactPage() {
                </div>
 
                <div className="bg-primary-dark text-white p-8 rounded-lg">
-                 <h3 className="text-xl font-bold font-display mb-4">Why Partner with Nexus?</h3>
+                 <h3 className="text-xl font-bold font-display mb-4">Why Partner with SCLADE?</h3>
                  <ul className="space-y-3">
-                   {['Award-winning design & development', 'Enterprise-grade security standards', 'Scalable, future-proof architecture', 'Dedicated support & maintenance'].map((item, i) => (
+                   {['Business and technology expertise under one roof', 'Practical and execution-focused approach', 'Founder-centric and long-term partnership mindset', 'Technology decisions aligned with business outcomes'].map((item, i) => (
                      <li key={i} className="flex items-center gap-3 text-gray-300">
                        <span className="w-1.5 h-1.5 bg-accent-primary rounded-full" />
                        {item}
@@ -88,18 +88,6 @@ export default function ContactPage() {
 
           </div>
         </div>
-      </section>
-
-      {/* Map Section */}
-      <section className="h-96 w-full bg-gray-200 relative">
-        <iframe 
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0636841243!2d-122.39659368468202!3d37.78799497975765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085807bedc517f5%3A0xe9c5b2a00c7f8a7e!2sSan%20Francisco%2C%20CA%2094105!5e0!3m2!1sen!2sus!4v1625686000000!5m2!1sen!2sus" 
-          width="100%" 
-          height="100%" 
-          style={{ border: 0 }} 
-          allowFullScreen 
-          loading="lazy"
-        ></iframe>
       </section>
     </>
   );

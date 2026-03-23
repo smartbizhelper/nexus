@@ -14,7 +14,7 @@ export default function CareersPage() {
       <section className="pt-40 pb-20 bg-primary-dark text-white text-center">
         <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6">Join Our Team</h1>
         <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-          We are looking for consultants, not just coders. Build your career with Nexus Tech.
+          We are looking for thinkers, builders, and advisors. Build your career with SCLADE.
         </p>
       </section>
 

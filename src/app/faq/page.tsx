@@ -17,63 +17,63 @@ const faqCategories = [
     category: 'General',
     questions: [
       {
-        q: 'What types of projects do you take on?',
-        a: 'We specialise in web applications, mobile apps, cloud platforms, AI/ML solutions, and digital transformation projects. From MVPs for startups to enterprise-scale platforms, we adapt our approach to your goals.',
+        q: 'What kind of businesses does SCLADE work with?',
+        a: 'We work primarily with startups, scale-ups, and SMEs across technology, fintech, healthtech, SaaS, and consumer digital sectors. Whether you are pre-revenue or scaling rapidly, we tailor our advisory to your stage and goals.',
       },
       {
-        q: 'What is your typical project timeline?',
-        a: 'Projects range from 6 weeks for MVPs to 6+ months for enterprise platforms. We provide detailed timeline estimates during our free discovery call after understanding your scope and requirements.',
+        q: 'What services does SCLADE offer?',
+        a: 'SCLADE provides Business Strategy & Planning, Technology & Digital Advisory, Operations & Process Optimization, Financial Planning & Modelling, and Fundraising Advisory. We combine strategic thinking with hands-on execution.',
       },
       {
-        q: 'Do you work with startups or only enterprises?',
-        a: 'Both. We have dedicated engagement models for each — from lean startup sprints to enterprise retainers with dedicated teams. About 40% of our work is with early-stage companies.',
-      },
-    ],
-  },
-  {
-    category: 'Process & Communication',
-    questions: [
-      {
-        q: 'How do you handle project communication?',
-        a: 'We use Slack for daily communication, provide bi-weekly sprint demos, and assign a dedicated project manager to every engagement. You will always know what is happening and what is coming next.',
-      },
-      {
-        q: 'Can we hire your team on a retainer basis?',
-        a: 'Yes. We offer flexible engagement models including fixed-price projects, dedicated team retainers, and staff augmentation — so you can scale up or down as needed.',
-      },
-      {
-        q: 'What tools and technologies do you use?',
-        a: 'Our core stack includes Next.js, React, Node.js, TypeScript, Python, and cloud platforms (AWS, GCP, Azure). We choose the best tools for each project rather than forcing a single stack.',
+        q: 'How is SCLADE different from a traditional consultancy?',
+        a: 'We are founder-centric, execution-focused, and outcome-driven. Unlike large consultancies that deliver reports and leave, we work alongside you to implement strategy, build technology solutions, and achieve measurable results.',
       },
     ],
   },
   {
-    category: 'Pricing & Engagement',
+    category: 'Engagement & Process',
     questions: [
       {
-        q: 'How do you price projects?',
-        a: 'We offer three models: fixed-price (for well-scoped projects), time & materials (for evolving requirements), and dedicated team (monthly retainer). We are transparent about costs from day one.',
+        q: 'What does a typical engagement look like?',
+        a: 'Every engagement starts with a discovery call to understand your business and challenges. We then propose a tailored plan covering strategy, milestones, and deliverables. Engagements can range from a focused 4-week sprint to a long-term advisory retainer.',
       },
       {
-        q: 'Do you offer free consultations?',
-        a: 'Absolutely. We provide a complimentary 30-minute discovery call to understand your needs, discuss feasibility, and propose the best approach — no strings attached.',
+        q: 'Can we engage SCLADE on a retainer basis?',
+        a: 'Yes. We offer flexible retainer models that give you ongoing access to our advisory team for strategy, technology decisions, financial planning, or fundraising support. This is ideal for growing companies that need a trusted partner on call.',
       },
       {
-        q: 'What is your payment structure?',
-        a: 'Typically 30% upfront, 40% at mid-project milestone, and 30% at launch. For retainers, billing is monthly. We are flexible and happy to discuss arrangements that suit your cash flow.',
+        q: 'How do you handle communication and updates?',
+        a: 'We assign a dedicated advisory lead to every engagement. You will receive regular progress updates, milestone reviews, and direct access via Slack, email, or scheduled calls. Transparency is a core principle.',
       },
     ],
   },
   {
-    category: 'Post-Launch',
+    category: 'Pricing & Getting Started',
     questions: [
       {
-        q: 'Do you provide ongoing support after launch?',
-        a: 'Yes. We offer maintenance and support packages ranging from basic (bug fixes and security patches) to premium (24/7 monitoring, feature development, and performance optimisation).',
+        q: 'How does SCLADE price its services?',
+        a: 'We offer project-based pricing for defined scopes, retainer plans for ongoing advisory, and success-fee arrangements for fundraising mandates. We are transparent about costs from the first conversation.',
       },
       {
-        q: 'Who owns the code and intellectual property?',
-        a: 'You do. All code, designs, and assets produced during the engagement are your property. We transfer everything at project completion along with full documentation.',
+        q: 'Do you offer a free consultation?',
+        a: 'Yes. We provide a complimentary 30-minute discovery call where we learn about your business, discuss challenges, and outline how we can help — no commitment required.',
+      },
+      {
+        q: 'How quickly can we get started?',
+        a: 'Most engagements kick off within one to two weeks of the initial call. For urgent needs, we can fast-track onboarding and begin delivering value within days.',
+      },
+    ],
+  },
+  {
+    category: 'Results & Outcomes',
+    questions: [
+      {
+        q: 'What kind of outcomes can we expect?',
+        a: 'Outcomes depend on the engagement type. Typical results include refined business models, technology roadmaps, operational cost savings, investor-ready financial models, and successful fundraising closes. We measure success by your growth.',
+      },
+      {
+        q: 'Do you share case studies or references?',
+        a: 'Yes. We have published case studies on our Work page and can provide references from previous clients upon request. Our track record speaks to consistent, measurable impact.',
       },
     ],
   },
@@ -171,7 +171,7 @@ export default function FAQPage() {
         <div className="container mx-auto px-4 max-w-2xl text-center">
           <FadeInView direction="up">
             <h2 className="text-2xl font-serif font-bold text-primary-dark dark:text-white mb-4">Still have questions?</h2>
-            <p className="text-text-muted mb-8">Book a free 30-minute call and we&apos;ll answer everything in person.</p>
+            <p className="text-text-muted mb-8">Book a free 30-minute discovery call and we&apos;ll answer everything in person.</p>
             <Link href="/contact">
               <Button size="lg">Get in Touch</Button>
             </Link>

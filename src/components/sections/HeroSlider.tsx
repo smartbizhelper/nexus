@@ -9,48 +9,48 @@ import { Button } from '../ui/Button';
 const slides = [
   {
     id: 1,
-    label: "Designing for",
-    title: "Connected Experiences",
-    subtitle: "Bridging the gap between physical and digital worlds through intuitive interfaces and robust IoT infrastructure.",
-    image: "https://images.pexels.com/photos/3861943/pexels-photo-3861943.jpeg?w=1600&q=80",
-    cta: "View our success stories",
-    link: "/work"
+    label: "SCLADE",
+    title: "Business & Technology Advisory",
+    subtitle: "We help startups and growing businesses design strategy, build technology, and scale with clarity.",
+    image: "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?w=1600&q=80",
+    cta: "Talk to Us",
+    link: "/contact"
   },
   {
     id: 2,
-    label: "Designing for",
-    title: "Enterprise Solutions",
-    subtitle: "Scalable digitally-enabled ecosystems that drive operational efficiency and business growth.",
-    image: "https://images.pexels.com/photos/3988944/pexels-photo-3988944.jpeg?w=1600&q=80",
-    cta: "Explore tailored solutions",
+    label: "Strategy",
+    title: "Business Strategy & Growth",
+    subtitle: "Business model structuring, market research, go-to-market strategy, and execution roadmaps for scalable growth.",
+    image: "https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?w=1600&q=80",
+    cta: "Explore our services",
     link: "/services"
   },
   {
     id: 3,
-    label: "Designing for",
-    title: "Financial Innovation",
-    subtitle: "Secure, compliant, and user-friendly fintech platforms for the modern economy.",
-    image: "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?w=1600&q=80",
-    cta: "See our fintech work",
-    link: "/work/fintech-platform"
+    label: "Technology",
+    title: "Technology & Digital Solutions",
+    subtitle: "Technology architecture planning, product advisory, automation, and system integration aligned with your business goals.",
+    image: "https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?w=1600&q=80",
+    cta: "See how we work",
+    link: "/process"
   },
   {
     id: 4,
-    label: "Designing for",
-    title: "Retail Transformation",
-    subtitle: "Reimagining the shopping experience with AI-driven personalization and seamless omnichannel flows.",
-    image: "https://images.pexels.com/photos/5386656/pexels-photo-5386656.jpeg?w=1600&q=80",
-    cta: "View retail case study",
-    link: "/work/ecommerce-redesign"
+    label: "Operations",
+    title: "Operations & Financial Clarity",
+    subtitle: "Operational workflows, process optimisation, financial projections, and strategic business planning.",
+    image: "https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg?w=1600&q=80",
+    cta: "View our approach",
+    link: "/services"
   },
   {
     id: 5,
-    label: "Designing for",
-    title: "Cloud & AI Platforms",
-    subtitle: "Harnessing the power of data and cloud computing to solve complex problems.",
-    image: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?w=1600&q=80",
-    cta: "Learn about AI services",
-    link: "/services/ai-ml-solutions"
+    label: "Advisory",
+    title: "Fundraising & Capital Advisory",
+    subtitle: "Investment readiness, pitch deck narrative, and fundraising strategy for eligible growth-stage businesses.",
+    image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?w=1600&q=80",
+    cta: "Book a Consultation",
+    link: "/contact"
   }
 ];
 

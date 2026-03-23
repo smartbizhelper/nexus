@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Privacy Policy | Nexus Tech',
+  title: 'Privacy Policy | SCLADE',
   description: 'Our commitment to protecting your privacy.',
 };
 
@@ -11,7 +11,7 @@ export default function PrivacyPolicyPage() {
         <p className="text-text-secondary mb-12">Last Updated: October 24, 2023</p>
 
         <div className="prose prose-lg max-w-none text-text-secondary">
-          <p>At Nexus Tech, we are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about our policy, or our practices with regards to your personal information, please contact us at privacy@nexustech.com.</p>
+          <p>At SCLADE, we are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about our policy, or our practices with regards to your personal information, please contact us at privacy@sclade.com.</p>
           
           <h2 className="text-2xl font-bold text-primary-dark mt-10 mb-4">1. Information We Collect</h2>
           <p>We collect personal information that you voluntarily provide to us when expressing an interest in obtaining information about us or our products and services, when participating in activities on the Website, or otherwise contacting us.</p>
@@ -38,12 +38,11 @@ export default function PrivacyPolicyPage() {
           <p>We may use cookies and similar tracking technologies (like web beacons and pixels) to access or store information. Specific information about how we use such technologies and how you can refuse certain cookies is set out in our Cookie Policy.</p>
 
           <h2 className="text-2xl font-bold text-primary-dark mt-10 mb-4">5. Contact Us</h2>
-          <p>If you have questions or comments about this policy, you may email us at privacy@nexustech.com or by post to:</p>
+          <p>If you have questions or comments about this policy, you may email us at privacy@sclade.com or by post to:</p>
           <address className="not-italic mt-4">
-            Nexus Tech Solutions, Inc.<br/>
-            101 Tech Avenue, Suite 500<br/>
-            San Francisco, CA 94105<br/>
-            United States
+            SCLADE Advisory<br/>
+            hello@sclade.com<br/>
+            Remote-first | Global reach
           </address>
         </div>
       </div>

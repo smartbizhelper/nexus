@@ -11,7 +11,7 @@ export function AwardsBadges() {
         
         <div className="lg:w-1/3 shrink-0 text-center lg:text-left">
           <h2 className="text-2xl font-serif font-bold text-primary-dark leading-tight">
-            An award winning global <br className="hidden lg:block"/>software company
+            A trusted business &<br className="hidden lg:block"/>technology advisory firm
           </h2>
         </div>
 

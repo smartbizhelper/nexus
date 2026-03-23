@@ -23,7 +23,7 @@ interface PersonalizationContextType {
   incrementVisit: () => void;
 }
 
-const STORAGE_KEY = 'nexus_personalization';
+const STORAGE_KEY = 'sclade_personalization';
 
 const defaultData: PersonalizationData = {
   visitCount: 0,

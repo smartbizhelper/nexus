@@ -5,7 +5,7 @@ export interface CookiePreferences {
   marketing: boolean;
 }
 
-const COOKIE_NAME = 'nexus_cookie_consent';
+const COOKIE_NAME = 'sclade_cookie_consent';
 const COOKIE_EXPIRY_DAYS = 365;
 
 export const defaultPreferences: CookiePreferences = {

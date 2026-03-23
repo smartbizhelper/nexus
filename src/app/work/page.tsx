@@ -8,7 +8,7 @@ import { CTABanner } from '@/components/sections/CTABanner';
 
 export default function WorkPage() {
   const [filter, setFilter] = useState('All');
-  const categories = ['All', 'Development', 'Design', 'AI & Data', 'Cloud'];
+  const categories = ['All', 'Business Strategy', 'Technology & Digital', 'Financial Planning', 'Fundraising Advisory'];
 
   const filtered = filter === 'All' 
     ? caseStudies 
@@ -20,7 +20,7 @@ export default function WorkPage() {
         <div className="container mx-auto px-4 max-w-7xl text-center">
            <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6">Our Work</h1>
            <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-             Real results for real businesses. Explore our portfolio of success stories.
+             Real impact for real businesses. Explore how we help companies grow, scale, and raise capital.
            </p>
         </div>
       </section>

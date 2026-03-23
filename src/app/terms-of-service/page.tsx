@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Terms of Service | Nexus Tech',
+  title: 'Terms of Service | SCLADE',
   description: 'Terms and conditions for using our services.',
 };
 
@@ -11,7 +11,7 @@ export default function TermsPage() {
         <p className="text-text-secondary mb-12">Last Updated: October 24, 2023</p>
 
         <div className="prose prose-lg max-w-none text-text-secondary">
-          <p>These Terms of Service ("Terms") constitute a legally binding agreement made between you, whether personally or on behalf of an entity ("you") and Nexus Tech Solutions ("we," "us" or "our"), concerning your access to and use of the Nexus Tech website as well as any other media form, media channel, mobile website or mobile application related, linked, or otherwise connected thereto (collectively, the "Site").</p>
+          <p>These Terms of Service (&quot;Terms&quot;) constitute a legally binding agreement made between you, whether personally or on behalf of an entity (&quot;you&quot;) and SCLADE Advisory (&quot;we,&quot; &quot;us&quot; or &quot;our&quot;), concerning your access to and use of the SCLADE website as well as any other media form, media channel, mobile website or mobile application related, linked, or otherwise connected thereto (collectively, the &quot;Site&quot;).</p>
           
           <h2 className="text-2xl font-bold text-primary-dark mt-10 mb-4">1. Agreement to Terms</h2>
           <p>By accessing the Site, you agree that you have read, understood, and agree to be bound by all of these Terms of Service. If you do not agree with all of these Terms of Service, then you are expressly prohibited from using the Site and you must discontinue use immediately.</p>
@@ -37,10 +37,9 @@ export default function TermsPage() {
           <h2 className="text-2xl font-bold text-primary-dark mt-10 mb-4">6. Contact Us</h2>
           <p>In order to resolve a complaint regarding the Site or to receive further information regarding use of the Site, please contact us at:</p>
           <address className="not-italic mt-4">
-            Nexus Tech Solutions, Inc.<br/>
-            101 Tech Avenue, Suite 500<br/>
-            San Francisco, CA 94105<br/>
-            legal@nexustech.com
+            SCLADE Advisory<br/>
+            hello@sclade.com<br/>
+            legal@sclade.com
           </address>
         </div>
       </div>

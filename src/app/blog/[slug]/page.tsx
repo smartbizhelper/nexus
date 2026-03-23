@@ -40,7 +40,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                  <div className="absolute inset-0 bg-accent-primary/20" />
               </div>
               <div className="text-left">
-                 <div className="text-sm font-bold">Nexus Team</div>
+                 <div className="text-sm font-bold">SCLADE Team</div>
                  <div className="text-xs text-white/50">{post.date}</div>
               </div>
            </div>

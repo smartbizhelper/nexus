@@ -21,7 +21,7 @@ export function CareerForm({ jobTitle }: { jobTitle: string }) {
       toast.success('Application submitted! We\'ll review and reach out soon.');
       form.reset();
     } catch {
-      toast.error('Something went wrong. Please try again or email talent@nexustech.com.');
+      toast.error('Something went wrong. Please try again or email careers@sclade.com.');
     } finally {
       setIsSubmitting(false);
     }
@@ -55,7 +55,7 @@ export function CareerForm({ jobTitle }: { jobTitle: string }) {
 
       <div>
          <label className="block text-sm font-bold text-text-primary mb-2">Resume / Portfolio</label>
-         <p className="text-sm text-text-muted mb-2">Please email your resume to talent@nexustech.com and reference this application.</p>
+         <p className="text-sm text-text-muted mb-2">Please email your resume to careers@sclade.com and reference this application.</p>
       </div>
 
       <div>

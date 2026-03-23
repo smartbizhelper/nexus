@@ -40,7 +40,7 @@ function WorkBlock({ study, index }: { study: any, index: number }) {
              Featured Work
            </span>
            <h2 className="text-xl text-text-muted mb-2 font-medium">
-             Read how our solutions help business
+             See how our advisory drives real outcomes
            </h2>
            <h3 className="text-3xl lg:text-4xl font-serif font-bold text-primary-dark mb-6 leading-tight">
              {study.title}

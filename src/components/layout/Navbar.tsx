@@ -27,9 +27,7 @@ export function Navbar() {
       <div className="container mx-auto px-4 max-w-7xl flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="relative z-50">
-           <span className="text-2xl font-bold tracking-tight text-white hover:text-accent-primary transition-colors">
-            NEXUS
-           </span>
+           <img src="/logo.png" alt="Logo" className='h-22 w-40' />
         </Link>
 
         {/* Desktop Nav */}
@@ -94,7 +92,7 @@ export function Navbar() {
 
           <Link href="/contact">
             <Button variant="primary" size="sm" className="hover:shadow-lg hover:shadow-accent-primary/20">
-              Contact Us
+              Talk to Us
             </Button>
           </Link>
         </nav>

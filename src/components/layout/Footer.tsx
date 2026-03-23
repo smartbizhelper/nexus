@@ -41,11 +41,11 @@ export function Footer() {
             <h4 className="text-lg font-serif font-bold mb-6">Business</h4>
             <ul className="space-y-4 text-gray-400">
               <li>
-                <a href="mailto:sales@nexustech.com" className="hover:text-accent-primary transition-colors">
-                  sales@nexustech.com
+                <a href="mailto:hello@sclade.com" className="hover:text-accent-primary transition-colors">
+                  hello@sclade.com
                 </a>
               </li>
-              <li>+1 (555) 123-4567</li>
+              <li>+1 (xxx) xxx-xxxx</li>
             </ul>
           </div>
 
@@ -54,8 +54,8 @@ export function Footer() {
             <h4 className="text-lg font-serif font-bold mb-6">Careers</h4>
             <ul className="space-y-4 text-gray-400">
               <li>
-                <a href="mailto:talent@nexustech.com" className="hover:text-accent-primary transition-colors">
-                  talent@nexustech.com
+                <a href="mailto:careers@sclade.com" className="hover:text-accent-primary transition-colors">
+                  careers@sclade.com
                 </a>
               </li>
               <li>
@@ -70,7 +70,7 @@ export function Footer() {
           <div>
              <h4 className="text-lg font-serif font-bold mb-6">Global Presence</h4>
              <div className="flex flex-wrap gap-2">
-                {['India', 'USA', 'UK', 'Singapore', '+10 Others'].map(loc => (
+                {['Remote-first', 'Global Reach'].map(loc => (
                   <span key={loc} className="bg-white/5 px-3 py-1 rounded-full text-xs text-gray-300 border border-white/10">
                     {loc}
                   </span>
@@ -83,7 +83,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-white/10 gap-6">
           
           <div className="flex items-center gap-2">
-            <span className="text-2xl font-bold tracking-tight">NEXUS</span>
+            <span className="text-2xl font-bold tracking-tight">SCLADE</span>
           </div>
 
           <div className="flex gap-6">
@@ -111,7 +111,7 @@ export function Footer() {
                </Link>
              ))}
            </div>
-           <p>© Nexus Tech 2026. All rights reserved.</p>
+           <p>© SCLADE 2026. All rights reserved.</p>
         </div>
 
       </div>

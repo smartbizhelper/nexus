@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/private/',
     },
-    sitemap: 'https://nexustech.com/sitemap.xml',
+    sitemap: 'https://sclade.com/sitemap.xml',
   };
 }

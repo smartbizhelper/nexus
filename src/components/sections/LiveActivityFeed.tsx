@@ -12,7 +12,7 @@ interface Activity {
 }
 
 const SEED_ACTIVITIES: Activity[] = [
-  { id: '1', message: 'Nexus Tech shipped Project Phoenix for TechCorp', timestamp: Date.now() - 3600000, icon: 'rocket' },
+  { id: '1', message: 'SCLADE delivered growth strategy for TechScale AI', timestamp: Date.now() - 3600000, icon: 'rocket' },
   { id: '2', message: 'New 5-star review from GlobalBank', timestamp: Date.now() - 7200000, icon: 'star' },
   { id: '3', message: 'Senior UI/UX Designer joined the team', timestamp: Date.now() - 43200000, icon: 'users' },
   { id: '4', message: 'Case study published: FinTech Platform Redesign', timestamp: Date.now() - 86400000, icon: 'check' },

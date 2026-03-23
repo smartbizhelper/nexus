@@ -7,7 +7,7 @@ export function Newsletter() {
     <div className="flex flex-col md:flex-row items-center justify-between gap-8 w-full">
       <div>
         <h3 className="text-xl font-serif font-bold text-white mb-2">Subscribe to our newsletter</h3>
-        <p className="text-gray-400 text-sm">Get the latest insights on technology and design delivered to your inbox.</p>
+        <p className="text-gray-400 text-sm">Get the latest insights on business strategy, technology, and growth delivered to your inbox.</p>
       </div>
       <form 
         action="https://formspree.io/f/YOUR_FORM_ID" 

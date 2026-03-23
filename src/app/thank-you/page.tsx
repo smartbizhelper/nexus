@@ -3,7 +3,7 @@ import { CheckCircle2, ArrowLeft } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 
 export const metadata = {
-  title: 'Thank You | Nexus Tech',
+  title: 'Thank You | SCLADE',
   description: 'Thank you for reaching out. We will get back to you soon.',
 };
 

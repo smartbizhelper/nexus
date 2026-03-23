@@ -11,8 +11,8 @@ export function NewsStrip() {
     <section className="bg-bg-light py-20">
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="mb-12">
-          <h2 className="text-4xl font-serif font-bold text-primary-dark mb-4">Latest revelations</h2>
-          <p className="text-text-muted text-lg">Stay in the know with the latest insights from our team.</p>
+          <h2 className="text-4xl font-serif font-bold text-primary-dark mb-4">Insights & Perspectives</h2>
+          <p className="text-text-muted text-lg">Strategy, technology, and growth insights from the SCLADE team.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">

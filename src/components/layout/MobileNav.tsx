@@ -66,7 +66,7 @@ export function MobileNav() {
           {/* Header */}
           <div className="flex items-center justify-between p-6 border-b border-white/10">
             <Link href="/" className="text-2xl font-bold tracking-tight text-white" onClick={() => setIsOpen(false)}>
-              NEXUS
+              SCLADE
             </Link>
             <button 
               onClick={() => setIsOpen(false)}

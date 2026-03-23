@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Cookie Policy | Nexus Tech',
+  title: 'Cookie Policy | SCLADE',
   description: 'How we use cookies and tracking technologies.',
 };
 
@@ -11,7 +11,7 @@ export default function CookiePolicyPage() {
         <p className="text-text-secondary mb-12">Last Updated: October 24, 2023</p>
 
         <div className="prose prose-lg max-w-none text-text-secondary">
-          <p>This Cookie Policy explains how Nexus Tech Solutions ("we", "us", and "our") uses cookies and similar technologies to recognize you when you visit our website at nexustech.com ("Website"). It explains what these technologies are and why we use them, as well as your rights to control our use of them.</p>
+          <p>This Cookie Policy explains how SCLADE Advisory (&quot;we&quot;, &quot;us&quot;, and &quot;our&quot;) uses cookies and similar technologies to recognize you when you visit our website at sclade.com (&quot;Website&quot;). It explains what these technologies are and why we use them, as well as your rights to control our use of them.</p>
           
           <h2 className="text-2xl font-bold text-primary-dark mt-10 mb-4">1. What are cookies?</h2>
           <p>Cookies are small data files that are placed on your computer or mobile device when you visit a website. Cookies are widely used by website owners in order to make their websites work, or to work more efficiently, as well as to provide reporting information.</p>

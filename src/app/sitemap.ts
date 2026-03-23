@@ -4,7 +4,7 @@ import { caseStudies } from '@/data/caseStudies';
 import { blogPosts } from '@/data/blogPosts';
 import { careers } from '@/data/careers';
 
-const BASE_URL = 'https://nexustech.com';
+const BASE_URL = 'https://sclade.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [

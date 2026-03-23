@@ -6,8 +6,8 @@
 import { blogPosts } from '@/data/blogPosts';
 import { careers } from '@/data/careers';
 
-const SITE_URL = 'https://nexustech.com';
-const ORG_NAME = 'Nexus Tech';
+const SITE_URL = 'https://sclade.com';
+const ORG_NAME = 'SCLADE';
 
 /* ------------------------------------------------------------------ */
 /*  Organisation                                                       */
@@ -19,24 +19,24 @@ export function generateOrganizationSchema() {
     name: ORG_NAME,
     url: SITE_URL,
     logo: `${SITE_URL}/logo.png`,
-    description: 'Leading software services and digital solutions provider',
+    description: 'Business & Technology Advisory firm helping startups and growing businesses design strategy, build technology, and scale with clarity',
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'San Jose',
-      addressRegion: 'CA',
+      addressLocality: 'Business District',
+      addressRegion: 'Global',
       addressCountry: 'US',
     },
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: '+1-555-0100',
-      contactType: 'Sales',
-      email: 'sales@nexustech.com',
+      telephone: '+1-xxx-xxx-xxxx',
+      contactType: 'Business Enquiry',
+      email: 'hello@sclade.com',
       availableLanguage: ['English'],
     },
     sameAs: [
-      'https://www.linkedin.com/company/nexustech',
-      'https://github.com/nexustech',
-      'https://twitter.com/nexustech',
+      'https://www.linkedin.com/company/sclade',
+      'https://github.com/sclade',
+      'https://twitter.com/sclade',
     ],
   };
 }

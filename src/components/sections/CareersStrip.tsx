@@ -18,9 +18,9 @@ export function CareersStrip() {
         <div className="flex flex-col md:flex-row justify-between items-end mb-12">
           <div>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">
-              A stellar career starts here!
+              Join the SCLADE team
             </h2>
-            <p className="text-white/60 text-lg">Looking for consultants, not just coders.</p>
+            <p className="text-white/60 text-lg">Looking for advisors, strategists, and execution partners.</p>
           </div>
           <Link href="/careers" className="text-accent-primary hover:text-white transition-colors mt-6 md:mt-0 font-medium">
              Show all openings →
